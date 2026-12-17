@@ -1,0 +1,37 @@
+{
+  "entities": {
+    "SupportTicket": {
+      "path": "support_tickets/{ticketId}",
+      "properties": {
+        "id": { "type": "string" },
+        "orderId": { "type": "string" },
+        "orderStatus": { "type": "string" },
+        "requesterType": { "type": "string" },
+        "requesterId": { "type": "string" },
+        "requesterName": { "type": "string" },
+        "priority": { "type": "string" },
+        "status": { "type": "string" },
+        "category": { "type": "string" },
+        "dateLabel": { "type": "string" },
+        "createdTime": { "type": "string" },
+        "assignedAgentId": { "type": "string" },
+        "userId": { "type": "string" },
+        "createdAt": { "type": "timestamp" }
+      }
+    },
+    "AgentProfile": {
+      "path": "agents/{agentId}",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "role": { "type": "string" },
+        "status": { "type": "string" },
+        "shift": { "type": "string" },
+        "resolvedToday": { "type": "number" },
+        "rating": { "type": "number" },
+        "userId": { "type": "string" }
+      }
+    }
+  }
+}

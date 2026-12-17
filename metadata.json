@@ -1,0 +1,6 @@
+{
+  "name": "RideHub Voice Chat Support",
+  "description": "Support-agent demo app for RideHub delivery platform with live rider map, WebRTC voice calls, 3-way conferencing, chat, ticketing, and admin console in Hindi and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
